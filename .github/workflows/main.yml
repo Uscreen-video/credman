@@ -15,14 +15,17 @@ jobs:
     strategy:
       matrix:
         ruby:
-          - 2.7
-          - 3.0
-          - 3.1
+          - "3.2"
+          - "3.3"
+          - "3.4"
         gemfile:
-          - activesupport_6
-          - activesupport_6_1
-          - activesupport_7
+          - activesupport_8_0
+          - activesupport_8_1
           - activesupport_master
+        exclude:
+          # Rails main requires Ruby >= 3.3.5
+          - ruby: "3.2"
+            gemfile: activesupport_master
 
     env:
       BUNDLE_GEMFILE: ${{ github.workspace }}/gemfiles/${{ matrix.gemfile }}.gemfile

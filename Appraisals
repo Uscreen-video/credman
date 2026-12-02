@@ -1,13 +1,9 @@
-appraise "activesupport-6" do
-  gem "activesupport", "~> 6.0.0"
+appraise "activesupport-8-0" do
+  gem "activesupport", "~> 8.0.0"
 end
 
-appraise "activesupport-6-1" do
-  gem "activesupport", "~> 6.1.0"
-end
-
-appraise "activesupport-7" do
-  gem "activesupport", "~> 7.0.0"
+appraise "activesupport-8-1" do
+  gem "activesupport", "~> 8.1.0"
 end
 
 appraise "activesupport-master" do
